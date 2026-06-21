@@ -1,0 +1,10 @@
+# Ignore input videos and metrics folders
+/Input videos/
+/Metrics/
+
+# Ignore virtual environment
+/venv/
+
+# IDE stuff (VS Code, PyCharm, etc.)
+.vscode/
+.idea/

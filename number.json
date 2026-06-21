@@ -1,0 +1,22 @@
+{
+  "img1.jpg": {
+    "vehicle_type": "bike",
+    "number_plate": "TS 09 AB 1234"
+  },
+  "img2.jpg": {
+    "vehicle_type": "car",
+    "number_plate": "AP 28 CD 5678"
+  },
+  "img3.jpg": {
+    "vehicle_type": "auto",
+    "number_plate": "TS 05 EF 9012"
+  },
+  "car.jpeg": {
+    "vehicle_type": "car",
+    "number_plate": "TS 10 ED 4584"
+  },
+  "scooty.jpeg": {
+    "vehicle_type": "bike",
+    "number_plate": "TS 10 ED 4584"
+  }
+}
